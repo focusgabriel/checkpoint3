@@ -1,0 +1,98 @@
+*{
+    margin:0;
+}
+.container{
+    margin-left: 10px;
+    width: 100%;
+}
+.header{
+    width: 100%;
+    background-color: crimson;
+    padding: 20px;
+}
+nav{
+    display: inline;
+    font-family: roboto;
+}
+nav a{
+    text-decoration: none;
+    /* border-bottom: 1px solid blueviolet; */
+    color: white;
+    /* text-align: center; */
+    padding: 20px;
+    
+}
+#about{
+    margin-top: 20vh;
+    margin-bottom: 20vh;
+    border-bottom: 1px solid crimson;
+    /* background-color: red; */
+    
+}
+#about h2, #work h2, #resume h2{
+    text-align: center;
+    color: crimson
+    
+}
+#work{
+    border-bottom: 1px solid crimson;
+    
+}
+#resume{
+    margin-top: 20vh;
+    margin-bottom: 20vh;
+    border-bottom: 1px solid crimson;
+    
+}
+#contact{
+    width: 60%;
+    /* border-bottom: 1px solid crimson; */
+    /*  */
+}
+#contact h3, #contact p{
+    text-align: center;
+    color:crimson;
+}
+form{
+    width: 100%;
+    border: 1px solid gray;
+    padding: 30px;
+    max-width: 380px;
+    
+}
+label{
+    display:block;
+    margin:0.5em;
+    
+}
+input[type=text],
+input[type=email]{
+    width: 80%;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    margin-left:10px;
+}
+textarea{
+    border: 1px solid gray;
+    margin-left:10px;
+    max-width: 220px;
+   
+}
+#submit{
+    display: block;
+    padding: 16px 32px;
+    background:crimson;
+    color:white;
+    border:none;
+    /* border-radius: 10px; */
+    margin: 5% 10%;
+}
+footer h4{
+    background-color: crimson;
+    padding: 22px;
+    text-align: center;
+    color:white;
+    font-size: 18px;
+    margin-left: 10px;
+}
